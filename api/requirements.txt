@@ -1,0 +1,12 @@
+scikit-learn==1.6.1
+joblib
+pandas
+python-docx
+pypdf
+pillow
+fastapi
+uvicorn
+python-multipart
+# Only needed for image-only / scanned PDFs and images (OCR). Pick one:
+# rapidocr-onnxruntime
+# ...or install tesseract on your system instead (Colab: !apt install tesseract-ocr)
