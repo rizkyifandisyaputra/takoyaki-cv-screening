@@ -225,6 +225,7 @@ def call_llm(text, model, api_key=None, timeout=120, tag=None):
         # the JSON; the model stops after the JSON object, so the
         # extra headroom does not add tokens to a good call.
         "max_tokens": 8000,
+        "reasoning": {"enabled": False},
     }
     last_error = None
     blank_retries = 0
